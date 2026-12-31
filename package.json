@@ -1,0 +1,21 @@
+{
+  "name": "champagne-shimmer-2027",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "render:poses": "node scripts/render_film.mjs poses --poses",
+    "render:film": "node scripts/render_film.mjs champagne-shimmer-2027.mp4 --crf 16",
+    "check:film": "py scripts/check_film.py champagne-shimmer-2027.mp4 review.jpg"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "vite": "^7.1.5"
+  }
+}
